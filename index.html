@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Convertisseur de devises</h1>
+    <label>Montant en euro (€) :</label>
+    <input type="number" id="montant" placeholder="Entrez un montant" />
+
+    <label>Devise cible :</label>
+    <select id="devise">
+      <option value="USD">Dollar américain (USD)</option>
+      <option value="GBP">Livre sterling (GBP)</option>
+      <option value="JPY">Yen japonais (JPY)</option>
+    </select>
+
+    <button id="convertir">Convertir</button>
+
+    <h2>Résultat : <span id="resultat">---</span></h2>
+
+    <script src="action.js"></script>
+  </body>
+</html>
